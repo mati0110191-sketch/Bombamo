@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bombamod",
+  "version": "${version}",
+  "name": "Bomba Mod",
+  "description": "Dodaje serwerową komendę /bomba do wyrzucania graczy.",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "pl.bombamod.BombaMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-permissions-api-v0": "*",
+    "fabric-api": "*"
+  }
+}
